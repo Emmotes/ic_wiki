@@ -1,0 +1,757 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//London Seasonal Calendar 2025-2035//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Solstices, Equinoxes and Meteorological Seasons (2025-2035)
+X-WR-CALDESC:London local dates. Astronomical and meteorological season sta
+ rts only.
+BEGIN:VEVENT
+UID:ab8ffa05-1bc3-4643-8de4-ab527606203c@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:Meteorological Spring
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:f154ca2c-5695-419c-b685-ed3fa6a83b24@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20250320
+DTEND;VALUE=DATE:20250321
+SUMMARY:Spring Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:61995c6e-7052-4f72-bb64-c005227627ea@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20250601
+DTEND;VALUE=DATE:20250602
+SUMMARY:Meteorological Summer
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:e68c42b9-a647-4ebd-841e-601b5b8b4fb8@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20250621
+DTEND;VALUE=DATE:20250622
+SUMMARY:Summer Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:e008e1eb-c1fd-4a6e-8293-804353b4bac2@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20250901
+DTEND;VALUE=DATE:20250902
+SUMMARY:Meteorological Autumn
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:f421d720-67d0-4849-ac9e-67c458cf7e28@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20250922
+DTEND;VALUE=DATE:20250923
+SUMMARY:Autumn Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:aaa09515-a5b5-4867-908f-77ad3a2d3021@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20251201
+DTEND;VALUE=DATE:20251202
+SUMMARY:Meteorological Winter
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:03a5f60b-76fb-46c1-8d61-180db13b940c@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:Winter Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:145cf333-cc33-4620-a884-68a7f683452f@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:Meteorological Spring
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:93099982-f9e6-42a6-9492-ae9c08148aa9@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:Spring Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:642a59bd-f217-4347-bf4c-f6a76f8a0821@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:Meteorological Summer
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:1bbe7e5a-f7af-4a18-b5d3-bb2393d568ed@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:Summer Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:56bb0778-ee5d-4b43-bc3e-69feb888a184@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Meteorological Autumn
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:267dcb3b-9c9d-4bac-b7b6-0eeb200dd807@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:Autumn Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:c5cd1291-eaa8-4ca5-9bee-3424fd86d803@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Meteorological Winter
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:a460ccb8-49b1-411c-8adf-aa816ffb6a27@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Winter Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:0cb0f285-aab7-4a42-806e-4265b918ed9d@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Meteorological Spring
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:7734092b-e0c4-4691-9e39-42931710d342@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Spring Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:3f8f4522-e00d-4481-bd51-6279e8f1e52d@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Meteorological Summer
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:2e1167ad-75ea-4b83-87f8-813a37280368@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Summer Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:b8dcedb2-1a00-438c-b9c6-a4cd4ef54504@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Meteorological Autumn
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:14e51219-50f0-4cc7-bc38-c70192d2cdcc@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Autumn Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:f8de020d-fb4d-4ae2-8bdc-ad2e769abd6f@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Meteorological Winter
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:fb203a66-485e-4d6b-8f8b-1ca63fb6896b@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Winter Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:86c3d43d-0afb-4545-a32f-01023808dba6@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:Meteorological Spring
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:216eca51-5a9c-4379-ae78-c9febeb45022@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+SUMMARY:Spring Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:e0e983c5-bba4-4de5-aa2a-2945e086fdb3@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20280601
+DTEND;VALUE=DATE:20280602
+SUMMARY:Meteorological Summer
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:bcaf55e7-ea97-41cc-96c8-e42b11bc40ed@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20280620
+DTEND;VALUE=DATE:20280621
+SUMMARY:Summer Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:02a55ab1-a088-414e-8d98-94ace49045cb@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20280901
+DTEND;VALUE=DATE:20280902
+SUMMARY:Meteorological Autumn
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:40a18272-44a4-4bba-b8d0-539657a62839@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20280922
+DTEND;VALUE=DATE:20280923
+SUMMARY:Autumn Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:83b0d45e-c52d-4802-a771-34d6b46a777c@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20281201
+DTEND;VALUE=DATE:20281202
+SUMMARY:Meteorological Winter
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:e196ae57-ea6d-4013-89a4-ddf559d9119b@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20281221
+DTEND;VALUE=DATE:20281222
+SUMMARY:Winter Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:b3ec85f8-27aa-4585-a9e1-9fad3072a6fe@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20290301
+DTEND;VALUE=DATE:20290302
+SUMMARY:Meteorological Spring
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:9c480117-cc40-40e2-84b6-386fb2470543@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20290320
+DTEND;VALUE=DATE:20290321
+SUMMARY:Spring Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:74fc5c22-c989-4766-b31b-1d8ee12d0b82@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20290601
+DTEND;VALUE=DATE:20290602
+SUMMARY:Meteorological Summer
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:9ebd9ec2-c865-41bc-bb62-e7e635ecf65b@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20290621
+DTEND;VALUE=DATE:20290622
+SUMMARY:Summer Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:99f9a533-0181-4ce7-a5d8-d25b933fe5c7@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20290901
+DTEND;VALUE=DATE:20290902
+SUMMARY:Meteorological Autumn
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:877ad760-75e4-4acd-b118-8ec67a673ad5@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+SUMMARY:Autumn Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:c194d388-d8c9-4d15-a2e5-e01ce915e6ef@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20291201
+DTEND;VALUE=DATE:20291202
+SUMMARY:Meteorological Winter
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:ee8bfb9a-91dd-4ee9-8e00-5b93d4032cf0@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20291221
+DTEND;VALUE=DATE:20291222
+SUMMARY:Winter Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:500029a2-7d5c-4983-8e40-da40eafb5e06@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20300301
+DTEND;VALUE=DATE:20300302
+SUMMARY:Meteorological Spring
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:f46e3f77-3794-4dc2-beef-5883f4b71a6a@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20300320
+DTEND;VALUE=DATE:20300321
+SUMMARY:Spring Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:d09f6490-1448-4d89-b472-d3a4fd231889@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20300601
+DTEND;VALUE=DATE:20300602
+SUMMARY:Meteorological Summer
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:a0be509d-d34c-4e7c-a542-ddabc7dcabd8@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20300621
+DTEND;VALUE=DATE:20300622
+SUMMARY:Summer Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:38c1a1f4-9e0f-4fa4-a61e-4f51555d45fa@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20300901
+DTEND;VALUE=DATE:20300902
+SUMMARY:Meteorological Autumn
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:4295d5c6-9e54-4cb3-b517-30f1b2c7ab25@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20300923
+DTEND;VALUE=DATE:20300924
+SUMMARY:Autumn Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:25d29a12-bd0d-4f48-a488-fb4819e42a74@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20301201
+DTEND;VALUE=DATE:20301202
+SUMMARY:Meteorological Winter
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:440af40f-20e9-4207-9969-4025d47c273b@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20301221
+DTEND;VALUE=DATE:20301222
+SUMMARY:Winter Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:2c9bdc8c-df15-4bd8-9df9-b436c34848dc@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20310301
+DTEND;VALUE=DATE:20310302
+SUMMARY:Meteorological Spring
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:ec715faa-06e8-4a97-b874-20f6b2c8a374@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20310320
+DTEND;VALUE=DATE:20310321
+SUMMARY:Spring Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:e1b32bfa-799c-4505-badc-58b85eb3a964@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20310601
+DTEND;VALUE=DATE:20310602
+SUMMARY:Meteorological Summer
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:f65f73f2-6c7e-44c2-8dd5-941556f57e4a@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20310621
+DTEND;VALUE=DATE:20310622
+SUMMARY:Summer Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:1933d017-31c8-4123-b473-b668c64e2411@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20310901
+DTEND;VALUE=DATE:20310902
+SUMMARY:Meteorological Autumn
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:2bc97327-bfb8-41cf-b2ee-8efbd5296b08@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20310923
+DTEND;VALUE=DATE:20310924
+SUMMARY:Autumn Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:8e7dbbeb-0683-4a7e-b179-49e2026cac73@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20311201
+DTEND;VALUE=DATE:20311202
+SUMMARY:Meteorological Winter
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:1eaa564e-4c4f-4c0e-9b32-0e5557110456@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20311222
+DTEND;VALUE=DATE:20311223
+SUMMARY:Winter Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:a85a5eb8-9e46-4fa5-b636-e3e0c1b17107@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20320301
+DTEND;VALUE=DATE:20320302
+SUMMARY:Meteorological Spring
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:26e06b80-3f80-41f3-a0f4-39b4c5d056e8@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20320320
+DTEND;VALUE=DATE:20320321
+SUMMARY:Spring Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:3a8da4a3-48e0-4122-a41f-285560e208d3@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20320601
+DTEND;VALUE=DATE:20320602
+SUMMARY:Meteorological Summer
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:3549ec36-c679-464c-88b5-d23f3524d944@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20320620
+DTEND;VALUE=DATE:20320621
+SUMMARY:Summer Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:30299457-2495-4090-a98e-c53bb06f4772@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20320901
+DTEND;VALUE=DATE:20320902
+SUMMARY:Meteorological Autumn
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:177fe744-21f2-4af4-8a95-8c980ddc7be6@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20320922
+DTEND;VALUE=DATE:20320923
+SUMMARY:Autumn Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:126f24b2-7e3e-4db2-b6bb-84a0efe707bc@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20321201
+DTEND;VALUE=DATE:20321202
+SUMMARY:Meteorological Winter
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:5248b371-c3b8-4b45-9ba9-b40cbd5f005f@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20321221
+DTEND;VALUE=DATE:20321222
+SUMMARY:Winter Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:343170cf-5c8e-4d8e-a188-e8d7d8fe1326@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20330301
+DTEND;VALUE=DATE:20330302
+SUMMARY:Meteorological Spring
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:26dac664-5581-4cf2-b7bd-8a407ec963a8@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20330320
+DTEND;VALUE=DATE:20330321
+SUMMARY:Spring Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:f31a0c80-a676-4ac1-9d96-edcd059c5260@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20330601
+DTEND;VALUE=DATE:20330602
+SUMMARY:Meteorological Summer
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:7d78c979-d445-4746-b2b5-5d1f3eb27745@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20330621
+DTEND;VALUE=DATE:20330622
+SUMMARY:Summer Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:5131e9e0-0b9a-427d-a435-0360d0429cd2@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20330901
+DTEND;VALUE=DATE:20330902
+SUMMARY:Meteorological Autumn
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:f504373c-f1ec-495d-bd01-ffad1e39a5a6@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20330922
+DTEND;VALUE=DATE:20330923
+SUMMARY:Autumn Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b8a2f7d-867d-471f-af12-a00369838aa4@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20331201
+DTEND;VALUE=DATE:20331202
+SUMMARY:Meteorological Winter
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:15fb05f3-936c-4be2-b00f-69296d32ea96@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20331221
+DTEND;VALUE=DATE:20331222
+SUMMARY:Winter Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:c6726d63-c458-4f25-b513-98a7b147959b@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20340301
+DTEND;VALUE=DATE:20340302
+SUMMARY:Meteorological Spring
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:ca40937a-35e9-4a76-bf95-47538b182822@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20340320
+DTEND;VALUE=DATE:20340321
+SUMMARY:Spring Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:544ed268-290e-483a-85db-7e9c8409f901@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20340601
+DTEND;VALUE=DATE:20340602
+SUMMARY:Meteorological Summer
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:9c711837-46e2-4c22-83a4-cfde976769d3@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20340621
+DTEND;VALUE=DATE:20340622
+SUMMARY:Summer Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:6de7f205-8910-431d-ba0c-afcbca6b2c3d@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20340901
+DTEND;VALUE=DATE:20340902
+SUMMARY:Meteorological Autumn
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:3c0f0151-f100-49b0-94e7-bbc66324b4a8@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20340922
+DTEND;VALUE=DATE:20340923
+SUMMARY:Autumn Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:9f2147ee-364d-48db-949c-a3239645da59@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20341201
+DTEND;VALUE=DATE:20341202
+SUMMARY:Meteorological Winter
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:15768dc2-57ba-42ca-b767-171c4de37aac@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20341221
+DTEND;VALUE=DATE:20341222
+SUMMARY:Winter Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:40412eb4-3544-475c-9498-dcb8f573b4ef@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20350301
+DTEND;VALUE=DATE:20350302
+SUMMARY:Meteorological Spring
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:cac98509-f947-4420-ba91-ab1f7120bb93@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20350320
+DTEND;VALUE=DATE:20350321
+SUMMARY:Spring Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:60099d5e-6efa-44eb-aeca-089ef883b73f@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20350601
+DTEND;VALUE=DATE:20350602
+SUMMARY:Meteorological Summer
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:f16a7453-1098-4509-aaaa-dd92b587c9c7@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20350621
+DTEND;VALUE=DATE:20350622
+SUMMARY:Summer Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:1fa4beab-96f6-4e66-bd1f-a2b2ead67eb2@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20350901
+DTEND;VALUE=DATE:20350902
+SUMMARY:Meteorological Autumn
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:c9cc6884-a8ab-471f-b98a-0062dfc90512@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20350923
+DTEND;VALUE=DATE:20350924
+SUMMARY:Autumn Equinox
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+UID:b48aa31c-5448-47c0-89a0-1f99cac04574@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20351201
+DTEND;VALUE=DATE:20351202
+SUMMARY:Meteorological Winter
+DESCRIPTION:Meteorological season start for the Northern Hemisphere. Season
+ s follow calendar months.
+END:VEVENT
+BEGIN:VEVENT
+UID:a4a369c9-4b5e-49bc-9e11-b82f4f6d961d@openai-calendar
+DTSTAMP:20261216T171700Z
+DTSTART;VALUE=DATE:20351222
+DTEND;VALUE=DATE:20351223
+SUMMARY:Winter Solstice
+DESCRIPTION:Astronomical season start for the Northern Hemisphere.
+END:VEVENT
+END:VCALENDAR
