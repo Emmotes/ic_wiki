@@ -1,5 +1,5 @@
 // eslint-disable-next-line no-unused-vars
-const v=2.104; // prettier-ignore
+const v=2.200; // prettier-ignore
 const LSKEY_data = `wikiData`;
 const LSKEY_spoilers = `wikiSpoilers`;
 const LSKEY_unsticky = `wikiUnstickyChamps`;
@@ -403,9 +403,40 @@ function addAttackData(champ, attack, ult) {
 	);
 }
 
+function addPrestackNote(prestack) {
+	if (!prestack || !prestack?.c) return "";
+
+	const readable = (list) => Array.isArray(list) ? arrayToListReadable(list) : "its ability";
+
+	let msg = "";
+	if (!prestack?.t) {
+		if (prestack.c === "hasdir")
+			msg = `This ability has a prestack component and buffs a prestack component of ${readable(prestack?.d)}.`;
+		else if (prestack.c === "hasind")
+			msg = `This ability has a prestack component and buffs prestack through ${readable(prestack?.i)} indirectly.`;
+		else if (prestack.c === "has") msg = "This ability has a prestack component.";
+		else if (prestack.c === "dir")
+			msg = `This does not have a prestack component but does buff a prestack component of ${readable(prestack?.d)}.`;
+		else if (prestack.c === "ind")
+			msg = `This does not have a prestack component but does buff prestack through ${readable(prestack?.i)} indirectly.`;
+	} else if (prestack.t === "mul") {
+		if (prestack.c === "has") msg = "This ability can apply multiple times.";
+		else if (prestack.c === "dir" || prestack.c === "hasdir") {
+			let abilities = Array.isArray(prestack?.d) ? arrayToListReadable(prestack.d) : "its ability";
+			msg = `This can buff multiple times through ${abilities}.`;
+		} else if (prestack.c === "ind" || prestack.c === "hasind") {
+			let abilities = Array.isArray(prestack?.i) ? arrayToListReadable(prestack.i) : "its ability";
+			msg = `This can buff multiple times through ${abilities} indirectly.`;
+		}
+	}
+
+	if (msg !== "")
+		msg = `<p><span style="font-size:1.2em;">ⓘ</span> <em>Note: ${msg}</em></p>`;
+
+	return msg;
+}
+
 function addAbilityData(champ, ability) {
-	const prestackPrefix = `<p><span style="font-size:1.2em;">ⓘ</span> <em>Note: This ability `;
-	const prestackSuffix = ` prestack.</em></p>`;
 	let content =
 		`<div class="abilityBorder"><div class="abilityBorderInner"><p class="abilityBorderName">` +
 		addAbilityImages(champ, ability) +
@@ -417,13 +448,7 @@ function addAbilityData(champ, ability) {
 			break;
 		}
 	}
-	let prestackText = ``;
-	if (ability.prestack != null && ability.prestack !== ``) {
-		prestackText += prestackPrefix;
-		if (ability.prestack === true) prestackText += `is`;
-		else if (ability.prestack === `maybe`) prestackText += `might be`;
-		prestackText += prestackSuffix;
-	}
+	const prestackText = addPrestackNote(ability?.prestack);
 	let desc = ability.desc.replaceAll(`>`, `<br>`);
 	desc = dealWithColours(desc);
 	content +=
@@ -850,6 +875,18 @@ function nf(number) {
 
 function sn(number) {
 	return sciNoteForm.format(number).toLocaleLowerCase();
+}
+
+function arrayToListReadable(arr, options = {}) {
+	const {symbolAnd = false} = options;
+	if (!Array.isArray(arr)) return ``;
+	arr = arr.filter((v) => v != null && v !== ``);
+	if (arr.length === 0) return ``;
+	if (arr.length === 1) return arr[0];
+	const and = symbolAnd ? ` & ` : ` and `;
+	if (arr.length === 2) return arr[0] + and + arr[1];
+
+	return arr.slice(0, -1).join(`, `) + and + arr[arr.length - 1];
 }
 
 function stringifyReplacer(key, value) {
