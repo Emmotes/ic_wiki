@@ -153,21 +153,26 @@ pre {
 }
 
 .menubar a {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+	min-width: 90px;
+	padding-bottom: 1px;
+	margin: 0 3px;
+	font-size: 0.9em;
+	
 	border-style: solid;
 	border-color: var(--OldMauve) var(--OldMauve) var(--OldMauve) var(--OldMauve);
-	font-size: 0.9em;
+}
+
+.menubar a div {
+	font-size: 1.4em;
 }
 
 .menubar a:hover {
 	border-style: solid;
 	border-color: var(--OldMauve) var(--OldMauve) var(--Spangle) var(--OldMauve);
-}
-
-.menuitem {
-	font-size: 1.4em;
-	text-align: center;
-	padding: 8px 20px 0;
-	height: 100%;
 }
 
 .spoilersNav {
